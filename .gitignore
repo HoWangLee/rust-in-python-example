@@ -1,0 +1,7 @@
+/target/
+/dist/
+/dist-win/
+/.venv/
+__pycache__/
+.pytest_cache/
+*.whl

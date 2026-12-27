@@ -1,0 +1,13 @@
+[build-system]
+requires = ["maturin>=1.7,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "rust-demo"
+version = "0.1.0"
+description = "A small example of Rust inside Python, shipped as a wheel"
+requires-python = ">=3.8"
+
+[tool.maturin]
+python-source = "python"
+module-name = "rust_demo._rust_demo"
